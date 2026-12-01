@@ -101,7 +101,8 @@ export function build(E) {
   for (const dx of [-0.75, 0.75]) E.cyl(0.04, 0.04, 2.0, E.mat("#2b2f3a"), [dx, 0, -0.3], { parent: R.stand, seg: 6 });
 
   // ---------- banka içi ----------
-  S.room({ x: IN, z: 0, w: 17, d: 10, h: 5.6, wall: T.wallpaper("#5a6b7a", "#52626f", "stripe"), floor: T.tiles("#e9e4da", "#2b2633", 6), floorRep: 0.25, window: false, door: false });
+  const room = S.room({ x: IN, z: 0, w: 17, d: 10, h: 5.6, wall: T.wallpaper("#5a6b7a", "#52626f", "stripe"), floor: T.tiles("#e9e4da", "#2b2633", 6), floorRep: 0.25, window: false, door: false });
+  room.children[0].position.y = 0.006; // sokak taşı zeminiyle üst üste binmesin (z-fighting)
   // duvar boyu kiralık kasa dolapları
   const lk = E.mat("#ffffff", { map: T.metal("#9aa3b0") }), knob = E.mat("#e8c45a");
   for (let cx = -8; cx <= 8; cx += 0.8) for (let cy = 0; cy < 6; cy++) {
