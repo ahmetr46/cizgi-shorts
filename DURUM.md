@@ -1,6 +1,6 @@
 # Proje Durumu — cizgi-short
 
-> Son güncelleme: 2026-12-01 (bulut: banka soygunu / Temel fıkrası hazırlığı)
+> Son güncelleme: 2026-12-01 (bulut: banka soygunu render)
 > Bu dosya her adımda güncellenir. Yeni oturumda Claude önce bunu okur.
 
 ## Hedef
@@ -37,10 +37,10 @@ Dil: **İngilizce** (kullanıcı İngilizce üretim istedi). İstisna: Türkçe 
   - 2026-11-24: Render bitti — 3 paralel işçiyle (~1,5 sn/kare etkin; tek işçi 2,3 sn/kare). `teslim/chicken.mp4` (54,8 sn, 1080x1920, -14 LUFS, donma/siyah kare yok) main'e gönderildi.
   - Kullanıcı bulut render'ını yavaş buldu (PC'de ~10 dk). Not: bulutta her zaman 3 paralel render işçisi kullan (aralıkları böl, `--resume`).
 - [x] 2026-11-24: **Japonya videosu bitti (yerel)** → `projeler/japan/out/Japan_You_Cant_Be_Fired.mp4` (70,4 sn, -14 LUFS, donma/siyah yok). Kullanıcı izleyip geri bildirim verecek. → `projeler/japan/` — kullanıcının İngilizce senaryosu (Japonya'da kovulamama / oidashi-beya / istifa ajansı). Ses Ryan, boşluklar 0,3 sn → `work/voice.wav` 70,6 sn. 26 çekim (`work/PLAN.md`). Tek metin değişikliği: "oidashi" → "oidashi beya", rakamlar yazıyla. Bilgi doğrulandı: İş Sözleşmesi Kanunu md.16; Momuri çalışanı Kasım 2024'te başka ajansla istifa etti. 
-- [ ] 2026-12-01: **Video 4 — Temel ile Dursun banka soygunu (Türkçe fıkra)**. Kullanıcı Türkçe senaryo verdi; **Türkçe seslendirme (edge-tts tr-TR-AhmetNeural)** seçti. Proje: `projeler/banka/`.
+- [x] 2026-12-01: **Video 4 — Temel ile Dursun banka soygunu (Türkçe fıkra)**. Kullanıcı Türkçe senaryo verdi; **Türkçe seslendirme (edge-tts tr-TR-AhmetNeural)** seçti. Proje: `projeler/banka/`.
   - Hazır: `script.txt` (84 kelime, ~45 sn tahmini), `story.js` (19 çekim, kelime numarasına bağlı → ses gelince otomatik oturur), `work/PLAN.md`, `make_sound.py` (efektler kelimelere bağlı sound.json üretir), cast.js'e `pudding` (muhallebi kâsesi) ve `flashlight` el eşyaları. Tahmini zamanlamayla önizleme kontrol edildi.
   - Not: motorda `E.W` genişlik sayısıyla gölgeleniyor (fonksiyon değil) → story.js kendi `WF()` yardımcısını kullanıyor.
-  - **Bekleyen:** bu oturum `cizgi-shorts` ortamında açılmadığı için edge-tts 403 verdi. Kullanıcı proje ortamını değiştirdi; yeni oturumda `projeler/banka/work/BITIR.md` adımlarıyla ses → zamanlama → render → `teslim/banka.mp4`.
+  - 2026-12-01 (cizgi-shorts ortamı): ses üretildi (Ahmet, 53 sn → boşluklar 0,38 sn, son manşet öncesi 0,6 sn → `work/voice.wav` 40,2 sn), zamanlama 84 kelime/19 parça/1228 kare, miks tamam (mischief 112 bpm), önizleme kontrol edildi. Render bitti (3 işçi, ~6 sn/kare/işçi) → `teslim/banka.mp4` (41,8 sn, -13,9 LUFS, donma/siyah yok) main'e gönderildi. Kullanıcı izleyip geri bildirim verecek.
 - [ ] **Sıradaki:** kullanıcı İngilizce senaryo gönderecek → video üret → `teslim/` → main; sonra bulutta yeni senaryodan tam video denemesi (bkz. Açık sorular 2); ayrıca kullanıcı videoyu izleyip geri bildirim verecek (çekim/altyazı/müzik değişikliği) → sonra listeden sıradaki fikir
 
 ## Açık sorular (kullanıcıya)

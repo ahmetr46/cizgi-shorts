@@ -4,7 +4,7 @@
   "style": "mischief",
   "bpm": 112,
   "start": 0.0,
-  "stop": 42.89,
+  "stop": 37.28,
   "sting": true,
   "level_db": -16
  },
@@ -14,130 +14,130 @@
    "kind": "whoosh"
   },
   {
-   "t": 3.55,
+   "t": 2.46,
    "kind": "thud",
    "gain_db": -5
   },
   {
-   "t": 4.52,
+   "t": 3.6,
    "kind": "ding",
    "gain_db": -5
   },
   {
-   "t": 6.43,
+   "t": 5.02,
    "kind": "cash",
    "gain_db": -4
   },
   {
-   "t": 7.25,
+   "t": 5.98,
    "kind": "whoosh"
   },
   {
-   "t": 7.75,
+   "t": 6.36,
    "kind": "bell",
    "gain_db": -8
   },
   {
-   "t": 9.47,
+   "t": 8.0,
    "kind": "door",
    "gain_db": -4
   },
   {
-   "t": 11.56,
+   "t": 9.6,
    "kind": "footsteps",
    "gain_db": -7
   },
   {
-   "t": 15.55,
+   "t": 12.44,
    "kind": "pop",
    "gain_db": -4
   },
   {
-   "t": 16.24,
+   "t": 13.15,
    "kind": "click",
    "gain_db": -4
   },
   {
-   "t": 16.69,
+   "t": 13.6,
    "kind": "door",
    "gain_db": -5
   },
   {
-   "t": 18.11,
+   "t": 15.04,
    "kind": "magic",
    "gain_db": -5
   },
   {
-   "t": 23.57,
+   "t": 20.14,
    "kind": "pop",
    "gain_db": -5
   },
   {
-   "t": 24.58,
+   "t": 20.96,
    "kind": "glass",
    "gain_db": -10
   },
   {
-   "t": 26.7,
+   "t": 22.94,
    "kind": "pop",
    "gain_db": -4
   },
   {
-   "t": 28.58,
+   "t": 24.49,
    "kind": "click",
    "gain_db": -4
   },
   {
-   "t": 29.03,
+   "t": 24.94,
    "kind": "door",
    "gain_db": -5
   },
   {
-   "t": 30.08,
+   "t": 26.0,
    "kind": "magic",
    "gain_db": -5
   },
   {
-   "t": 32.69,
+   "t": 28.1,
    "kind": "glass",
    "gain_db": -10
   },
   {
-   "t": 33.84,
+   "t": 28.84,
    "kind": "boing",
    "gain_db": -6
   },
   {
-   "t": 35.95,
+   "t": 30.9,
    "kind": "boing",
    "gain_db": -7
   },
   {
-   "t": 38.62,
+   "t": 33.12,
    "kind": "footsteps",
    "gain_db": -7
   },
   {
-   "t": 40.42,
+   "t": 35.14,
    "kind": "whoosh"
   },
   {
-   "t": 41.09,
+   "t": 35.72,
    "kind": "paper",
    "gain_db": -4
   },
   {
-   "t": 42.89,
+   "t": 37.28,
    "kind": "swish",
    "gain_db": -2
   },
   {
-   "t": 44.18,
+   "t": 38.42,
    "kind": "impact",
    "gain_db": -5
   },
   {
-   "t": 45.66,
+   "t": 40.01,
    "kind": "crash",
    "gain_db": -8
   }
