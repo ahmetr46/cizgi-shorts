@@ -1,0 +1,145 @@
+{
+ "voice": "work/voice.wav",
+ "music": {
+  "style": "mischief",
+  "bpm": 112,
+  "start": 0.0,
+  "stop": 42.89,
+  "sting": true,
+  "level_db": -16
+ },
+ "sfx": [
+  {
+   "t": 0.05,
+   "kind": "whoosh"
+  },
+  {
+   "t": 3.55,
+   "kind": "thud",
+   "gain_db": -5
+  },
+  {
+   "t": 4.52,
+   "kind": "ding",
+   "gain_db": -5
+  },
+  {
+   "t": 6.43,
+   "kind": "cash",
+   "gain_db": -4
+  },
+  {
+   "t": 7.25,
+   "kind": "whoosh"
+  },
+  {
+   "t": 7.75,
+   "kind": "bell",
+   "gain_db": -8
+  },
+  {
+   "t": 9.47,
+   "kind": "door",
+   "gain_db": -4
+  },
+  {
+   "t": 11.56,
+   "kind": "footsteps",
+   "gain_db": -7
+  },
+  {
+   "t": 15.55,
+   "kind": "pop",
+   "gain_db": -4
+  },
+  {
+   "t": 16.24,
+   "kind": "click",
+   "gain_db": -4
+  },
+  {
+   "t": 16.69,
+   "kind": "door",
+   "gain_db": -5
+  },
+  {
+   "t": 18.11,
+   "kind": "magic",
+   "gain_db": -5
+  },
+  {
+   "t": 23.57,
+   "kind": "pop",
+   "gain_db": -5
+  },
+  {
+   "t": 24.58,
+   "kind": "glass",
+   "gain_db": -10
+  },
+  {
+   "t": 26.7,
+   "kind": "pop",
+   "gain_db": -4
+  },
+  {
+   "t": 28.58,
+   "kind": "click",
+   "gain_db": -4
+  },
+  {
+   "t": 29.03,
+   "kind": "door",
+   "gain_db": -5
+  },
+  {
+   "t": 30.08,
+   "kind": "magic",
+   "gain_db": -5
+  },
+  {
+   "t": 32.69,
+   "kind": "glass",
+   "gain_db": -10
+  },
+  {
+   "t": 33.84,
+   "kind": "boing",
+   "gain_db": -6
+  },
+  {
+   "t": 35.95,
+   "kind": "boing",
+   "gain_db": -7
+  },
+  {
+   "t": 38.62,
+   "kind": "footsteps",
+   "gain_db": -7
+  },
+  {
+   "t": 40.42,
+   "kind": "whoosh"
+  },
+  {
+   "t": 41.09,
+   "kind": "paper",
+   "gain_db": -4
+  },
+  {
+   "t": 42.89,
+   "kind": "swish",
+   "gain_db": -2
+  },
+  {
+   "t": 44.18,
+   "kind": "impact",
+   "gain_db": -5
+  },
+  {
+   "t": 45.66,
+   "kind": "crash",
+   "gain_db": -8
+  }
+ ]
+}
