@@ -67,7 +67,7 @@ export function makeSets(E) {
     const { w = 10, d = 8, h = 3.6, x = 0, z = 0, wall = T.wallpaper("#f3d9a8", "#e9c58a"), floor = T.planks("#b9824f"), floorRep = 0.35, window: win = true, door = true, ceiling = false, sideWalls = true, parent } = o;
     const g = E.group(parent, [x, 0, z]);
     const fl = floor.clone(); fl.needsUpdate = true; fl.repeat.set(w * floorRep, d * floorRep);
-    const fm = E.plane(w, d, M("#ffffff", { map: fl }), [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], parent: g }); fm.castShadow = false;
+    const fm = E.plane(w, d, M("#ffffff", { map: fl }), [0, 0.006, 0], { rot: [-Math.PI / 2, 0, 0], parent: g }); fm.castShadow = false; // E.ground (y=0) ile üst üste binmesin; halı 0.012
     const wt = wall.clone(); wt.needsUpdate = true; wt.repeat.set(w / 4, 1);
     E.plane(w, h, M("#ffffff", { map: wt }), [0, h / 2, -d / 2], { parent: g });
     if (sideWalls) { const st = wall.clone(); st.needsUpdate = true; st.repeat.set(d / 4, 1); E.plane(d, h, M("#ffffff", { map: st }), [-w / 2, h / 2, 0], { rot: [0, Math.PI / 2, 0], parent: g }); E.plane(d, h, M("#ffffff", { map: st }), [w / 2, h / 2, 0], { rot: [0, -Math.PI / 2, 0], parent: g }); }

@@ -20,3 +20,6 @@ Seslendirmeli dikey çizgi film Short'ları üretme projesi. Video üretimi içi
 - **Dal/PR kullanma — her şeyi doğrudan `main`'e commit'le ve gönder** (kullanıcının kalıcı izni, 2026-11-24). Oturum başka bir `claude/...` dalında başlasa bile işini `main`'e gönder: `git fetch origin main && git merge --no-edit origin/main` (gerekirse), sonra `git push origin HEAD:main`. PR açma. Proje tamamlandı; kullanıcı sadece senaryo verip video istiyor.
 - Bitince kullanıcıya **doğrudan indirme linkini** ver: `https://github.com/ahmetr46/cizgi-shorts/raw/main/teslim/<dosya>.mp4`.
 - Ağ: bulut ortamı olarak **`cizgi-shorts`** seçilmeli (izinli: speech.platform.bing.com = edge-tts; huggingface.co + hf.co CDN'leri = faster-whisper modeli). 403 alırsan kullanıcıya yeni oturumu `cizgi-shorts` ortamıyla açmasını söyle.
+
+## Bilinen hatalar (tekrarlanmasın)
+- **Üst üste binen zemin (2026-12-01, banka videosu):** iç mekân zemini `E.ground` ile aynı y=0'daydı → karo ve sokak taşı iç içe titredi. Kitte düzeltildi (`kit/engine/sets.js`: `S.room` zemini y=0,006). Elle düz yüzey eklerken aynı yüksekliğe iki düzlem koyma (sıra SKILL.md 4.3 "Zemin katmanları"). Önizlemede iç mekân zeminine özellikle bak.
